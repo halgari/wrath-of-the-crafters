@@ -23,10 +23,11 @@ Contents:
 
 ## 1. Opening the crafting window
 
-Make camp. The camp screen has a Crafting row below Scroll Scribing; click it. The window has five tabs: Potions;
-Scrolls, wands, staves; Arms and armor; Wondrous items, rings; Projects. The left column picks the crafter, the middle
-column lists what that crafter can make (search, slot filter and sort at the top), and the right column shows the
-price, requirements and check for the selected item. Craft asks for confirmation and takes the gold.
+Make camp. The camp screen has a Crafting button on a tab below its close button, at the right edge of the page; click
+it. The window has five tabs: Potions; Scrolls, wands, staves; Arms and armor; Wondrous items, rings; Projects. The
+left column picks the crafter, the middle column lists what that crafter can make (search, slot filter and sort at the
+top), and the right column shows the price, requirements and check for the selected item. Craft asks for confirmation
+and takes the gold.
 
 ## 2. Who crafts
 

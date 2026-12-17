@@ -26,7 +26,7 @@ Crafted items keep their own name and price everywhere in the game. A Flaming Co
 
 ## How it works
 
-Make camp. The camp screen has a Crafting row below Scroll Scribing. Click it, choose who crafts, then choose the item. The window shows the market price, what you pay, the crafting check and how many days it takes. Click Craft and the project goes on the Projects tab. Projects move forward each time the party rests, at 1 day for each 1,000 gp of the item's price. The finished item goes into your inventory.
+Make camp and press the Crafting button on the camp screen. Choose who crafts, then choose the item. The window shows the market price, what you pay, the crafting check and how many days it takes. Click Craft and the project goes on the Projects tab. Projects move forward each time the party rests, at 1 day for each 1,000 gp of the item's price. The finished item goes into your inventory.
 
 ## Who crafts
 

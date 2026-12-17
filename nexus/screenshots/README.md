@@ -2,7 +2,7 @@
 
 Wrath of the Crafters 0.1.0, for the Nexus Mods image gallery. Each line is the file, then the title and caption to use on Nexus.
 
-- 01-camp-crafting-row.png: Crafting at Camp. Make camp and the Crafting row sits under Scroll Scribing.
+- 01-camp-crafting-row.png: Crafting at Camp. Make camp and press Crafting to open the crafting window.
 - 02-new-weapon-adamantine-holy.png: Forge a New Weapon. Base item, material, masterwork, bonus and abilities, priced as one item.
 - 02b-ability-search.png: Search the Abilities. Type to filter a long ability list. Checked abilities stay put.
 - 03-upgrade-owned-armor.png: Upgrade What You Own. Seelah's banded mail goes from +1 to +2 with light fortification.
