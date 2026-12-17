@@ -1,0 +1,30 @@
+![Wrath of the Crafters](nexus/header.png)
+
+# Wrath of the Crafters
+
+Wrath of the Crafters adds Pathfinder item crafting to Pathfinder: Wrath of the Righteous. You can make potions, scrolls, wands, staves, metamagic rods, rings, wondrous items and magic weapons and armor, with the tabletop prices, caster levels, crafting checks and crafting time. The crafting window is built from the game's own screens, and opens from the camp screen.
+
+- Documentation: [docs/tabletop-crafting.md](docs/tabletop-crafting.md)
+- Differences from tabletop: [docs/crafting-tabletop-differences.md](docs/crafting-tabletop-differences.md)
+- Downloads: [Releases](https://github.com/halgari/wrath-of-the-crafters/releases)
+
+## Status
+
+The latest release is [0.1.0](https://github.com/halgari/wrath-of-the-crafters/releases/tag/v0.1.0), the first one.
+
+## Installing
+
+1. Download the zip from Releases.
+2. Extract it into the game's Modifications folder, so that a `WrathMods.TabletopCrafting` folder ends up inside it. On Windows the folder is `%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications`. On Linux under Proton it is the same path inside the game's Proton prefix.
+3. Start the game and enable Wrath of the Crafters in the mod manager.
+
+Some saves made with the mod won't load without it. Read "Saves and removing the mod" in the documentation before you remove it.
+
+## This repository
+
+The mod's source is not public. This repository holds:
+
+- Releases: the packaged mod.
+- `nexus/`: the Nexus Mods page text (`nexus-description.bbcode` to paste, `nexus-description.md` to read) and its images (`header` and `main`, as PNG and WebP; `main-title` has the title on it).
+- `nexus/screenshots/`: the screenshots for the Nexus image gallery, with their captions in `nexus/screenshots/README.md`.
+- `docs/`: the player documentation.
