@@ -10,7 +10,7 @@ Wrath of the Crafters adds Pathfinder item crafting to Pathfinder: Wrath of the 
 
 ## Status
 
-The latest release is [0.1.0](https://github.com/halgari/wrath-of-the-crafters/releases/tag/v0.1.0), the first one.
+The latest release is [0.1.1](https://github.com/halgari/wrath-of-the-crafters/releases/tag/v0.1.1).
 
 ## Installing
 

@@ -128,10 +128,6 @@ checked stay listed while you search. Besides the abilities the game already has
 seeking, quenching, thawing, grounding, human, elf, dwarf, gnome, halfling and elemental outsider bane, and the armor
 abilities invulnerability, greater shadow, improved sonic resistance, poison-resistant, balanced and deathless.
 
-A spell storing weapon holds one targeted spell of 3rd level or lower, chosen when it is made. When the weapon hits
-and deals damage, it casts the spell on the target once and is then empty. During a camp rest, a party caster who can
-cast the spell spends a slot of its level to fill the weapon again.
-
 Mithral and darkwood items weigh half as much.
 
 ## 8. Rings and wondrous items

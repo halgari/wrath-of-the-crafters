@@ -1,6 +1,6 @@
 # Screenshots
 
-Wrath of the Crafters 0.1.0, for the Nexus Mods image gallery. Each line is the file, then the title and caption to use on Nexus.
+Wrath of the Crafters 0.1.1, for the Nexus Mods image gallery. Each line is the file, then the title and caption to use on Nexus.
 
 - 01-camp-crafting-row.png: Crafting at Camp. Make camp and press Crafting to open the crafting window.
 - 02-new-weapon-adamantine-holy.png: Forge a New Weapon. Base item, material, masterwork, bonus and abilities, priced as one item.
@@ -15,8 +15,6 @@ Wrath of the Crafters 0.1.0, for the Nexus Mods image gallery. Each line is the 
 - 09-rings-wondrous.png: Rings and Wondrous Items. The published items, at their published prices.
 - 10-custom-wondrous.png: Make Your Own Wondrous Item. Name it and give it bonuses and a spell. This medallion casts heroism three times a day.
 - 11-metamagic-rods.png: Metamagic Rods. Lesser, normal and greater rods of the metamagic feats.
-- 12a-spell-storing-picker.png: Spell Storing. Choose the spell the weapon holds.
-- 12b-spell-storing-weapon.png: Spell Storing Weapon. Seelah's longsword casts inflict serious wounds on the next hit.
 - 13-projects.png: Projects. Work moves forward every time you rest. Pause or cancel any project.
 - 14a-crafter-workshop.png: The Crusade Workshop. No feats needed. In Act 2 it charges 90% of the market price.
 - 14b-crafter-party-member.png: Or Craft It Yourself. With the feat, Ember makes the same cloak for 4,500 gp instead of 8,100.

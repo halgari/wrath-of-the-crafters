@@ -16,7 +16,7 @@ New weapons, armor and shields. Choose the base item, a special material (adaman
 
 Upgrades. Raise the bonus on a weapon or armor you already own and add special abilities to it.
 
-Special abilities the game doesn't have: defending, guardian, merciful, seeking, spell storing, quenching, thawing, grounding, bane against humans, elves, dwarves, gnomes, halflings and elemental outsiders, and for armor invulnerability, greater shadow, improved sonic resistance, poison-resistant, balanced and deathless.
+Special abilities the game doesn't have: defending, guardian, merciful, seeking, quenching, thawing, grounding, bane against humans, elves, dwarves, gnomes, halflings and elemental outsiders, and for armor invulnerability, greater shadow, improved sonic resistance, poison-resistant, balanced and deathless.
 
 Rings and wondrous items. Buy the published ones (cloaks of resistance, rings of protection, belts, headbands and the rest) at their published prices, or design your own. A custom item can carry ability score bonuses, armor, natural armor, deflection, resistance, skill bonuses, energy resistance, and one spell: at will, 1 to 4 times a day, or always on if the spell allows it. You can name it.
 

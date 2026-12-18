@@ -37,7 +37,7 @@ Where Wrath of the Crafters differs from the Pathfinder rules, and why. Player d
 | Belt of physical perfection +6 costs 77,000 gp | 72,000 gp, half its price | The published cost is a typo |
 
 Not available: dancing, ghost touch armor, etherealness, distance, impact, wounding, slick, cunning, conductive,
-menacing, courageous, ominous, glamered, impervious, allying, called, ki focus, returning, throwing and firearm
-abilities; wand recharging; adding spells to a finished staff; cursed items; rods other than metamagic rods.
+menacing, courageous, ominous, glamered, impervious, allying, called, ki focus, returning, throwing, spell storing
+and firearm abilities; wand recharging; adding spells to a finished staff; cursed items; rods other than metamagic rods.
 Most have no matching mechanic in the game (no incorporeal plane, no
 range increments, no nonlethal damage, no Escape Artist).
