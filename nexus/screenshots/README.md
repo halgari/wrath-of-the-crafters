@@ -1,6 +1,6 @@
 # Screenshots
 
-Wrath of the Crafters 0.1.1, for the Nexus Mods image gallery. Each line is the file, then the title and caption to use on Nexus.
+Wrath of the Crafters 0.1.2, for the Nexus Mods image gallery. Each line is the file, then the title and caption to use on Nexus.
 
 - 01-camp-crafting-row.png: Crafting at Camp. Make camp and press Crafting to open the crafting window.
 - 02-new-weapon-adamantine-holy.png: Forge a New Weapon. Base item, material, masterwork, bonus and abilities, priced as one item.

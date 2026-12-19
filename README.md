@@ -10,13 +10,15 @@ Wrath of the Crafters adds Pathfinder item crafting to Pathfinder: Wrath of the 
 
 ## Status
 
-The latest release is [0.1.1](https://github.com/halgari/wrath-of-the-crafters/releases/tag/v0.1.1).
+The latest release is [0.1.2](https://github.com/halgari/wrath-of-the-crafters/releases/tag/v0.1.2). With Kitchen Sink 0.4.0 or later installed, its guns and butchering axe can be crafted too.
 
 ## Installing
 
 1. Download the zip from Releases.
 2. Extract it into the game's Modifications folder, so that a `WrathMods.TabletopCrafting` folder ends up inside it. On Windows the folder is `%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications`. On Linux under Proton it is the same path inside the game's Proton prefix.
 3. Start the game and enable Wrath of the Crafters in the mod manager.
+
+If you update by hand, delete the old `WrathMods.TabletopCrafting` folder before unpacking the new one.
 
 Some saves made with the mod won't load without it. Read "Saves and removing the mod" in the documentation before you remove it.
 

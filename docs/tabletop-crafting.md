@@ -130,6 +130,11 @@ abilities invulnerability, greater shadow, improved sonic resistance, poison-res
 
 Mithral and darkwood items weigh half as much.
 
+With Kitchen Sink 0.4.0 or later installed, New weapon also offers its pistol, musket, double barreled pistol, double
+barreled musket, blunderbuss and butchering axe, and owned ones can be enchanted. A gun takes adamantine, cold iron,
+mithral or alchemical silver (not darkwood) and ranged abilities only. It keeps working as a gun, and a gun that is
+broken or has a fired barrel can still be enchanted.
+
 ## 8. Rings and wondrous items
 
 The tab lists the published items the game has (cloaks of resistance, rings of protection, belts and headbands,
@@ -180,3 +185,8 @@ enchantments.
 The mod's own content (the crafting feats, generated potions, scrolls and wands, staves, spell powers on rings and
 wondrous items, and the added weapon and armor abilities) needs the mod: a save that holds any of it does not load
 without the mod.
+
+The mod is one folder, `WrathMods.TabletopCrafting`, in the game's `Modifications` folder. Its rules tables, icons and
+text are inside its dll, so the folder holds only the manifest, the settings, `Assemblies/TabletopCrafting.dll` and
+the empty `Bundles/` and `Blueprints/`. When updating from 0.1.1 or older, delete the old folder first: its `Data/`,
+`Icons/`, `Localization/` and `Blueprints/*.patch.json` are no longer used (the mod ignores them and says so in its log).

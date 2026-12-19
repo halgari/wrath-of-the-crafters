@@ -22,6 +22,8 @@ Rings and wondrous items. Buy the published ones (cloaks of resistance, rings of
 
 Metamagic rods: lesser, normal and greater.
 
+With Kitchen Sink 0.4.0 or later installed, its pistol, musket, double barreled pistol, double barreled musket, blunderbuss and butchering axe can be made too, from scratch or by enchanting one you own. A crafted gun is still a gun: it reloads and uses its barrels as before.
+
 Crafted items keep their own name and price everywhere in the game. A Flaming Cold Iron Longsword +2 is called that in your inventory, is worth 20,332 gp, and sells to a vendor at the game's usual rate.
 
 ## How it works
@@ -54,7 +56,7 @@ In the game's mod manager window:
 2. Extract it into the game's Modifications folder, so that a WrathMods.TabletopCrafting folder ends up inside it. On Windows the folder is %USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications. On Linux under Proton it is the same path inside the game's Proton prefix.
 3. Start the game and enable Wrath of the Crafters in the mod manager.
 
-It does not need Kitchen Sink or any other mod. I have not tested it next to other crafting mods, so use one crafting mod at a time.
+If you update by hand, delete the old WrathMods.TabletopCrafting folder first. It does not need Kitchen Sink or any other mod; Kitchen Sink only adds its guns and axe to what you can craft. I have not tested it next to other crafting mods, so use one crafting mod at a time.
 
 ## Saves and removing the mod
 
