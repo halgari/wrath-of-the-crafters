@@ -1,6 +1,6 @@
 # Wrath of the Crafters
 
-Wrath of the Crafters adds Pathfinder item crafting to Pathfinder: Wrath of the Righteous. You can make potions, scrolls, wands, staves, metamagic rods, rings, wondrous items and magic weapons and armor, with the tabletop prices, caster levels, crafting checks and crafting time.
+Wrath of the Crafters adds Pathfinder item crafting to Pathfinder: Wrath of the Righteous. You can make potions, scrolls, wands, staves, metamagic rods, rings, wondrous items, magic weapons and armor, and golems, with the tabletop prices, caster levels, crafting checks and crafting time.
 
 At the table, crafting is one of the things my casters do most. They spend downtime and gold on the items the party actually needs instead of waiting for loot. The game has the camp scribe and alchemist and not much else, so I built the rest. The rules come from the Pathfinder SRD and follow it wherever the game can. Where it can't, the documentation lists the difference and the reason.
 
@@ -24,6 +24,8 @@ Metamagic rods: lesser, normal and greater.
 
 With Kitchen Sink 0.4.0 or later installed, its pistol, musket, double barreled pistol, double barreled musket, blunderbuss and butchering axe can be made too, from scratch or by enchanting one you own. A crafted gun is still a gun: it reloads and uses its barrels as before.
 
+Golems. With Craft Construct, a caster can build a wood, stone, iron, gold or adamantine golem at the Bestiary's price, cost and caster level. The finished golem joins its creator as a pet on the party bar, takes a name, fights and travels with the party, and keeps the game's golem traits. It heals when the party rests and is gone for good if destroyed. The Crusade workshop can build one too.
+
 Crafted items keep their own name and price everywhere in the game. A Flaming Cold Iron Longsword +2 is called that in your inventory, is worth 20,332 gp, and sells to a vendor at the game's usual rate.
 
 ## How it works
@@ -38,7 +40,7 @@ The Crusade workshop. The Knight Commander's artificers make anything the window
 
 Characters with item creation feats. Anyone in the party or the reserve can craft what their feats allow, mercenaries included, and pays the tabletop cost to create, which is half the price of the magic part. Each crafter works on one project at a time, so a hired mercenary wizard with Craft Wondrous Item is one more production line. A reserve character keeps working back at the capital.
 
-The feats are Craft Wondrous Item, Craft Magic Arms and Armor, Craft Wand, Forge Ring, Craft Rod, Craft Staff, Master Craftsman and Cooperative Crafting, plus the game's own Brew Potion and Scribe Scroll. The item creation feats are also wizard bonus feats.
+The feats are Craft Wondrous Item, Craft Magic Arms and Armor, Craft Wand, Forge Ring, Craft Rod, Craft Staff, Craft Construct, Master Craftsman and Cooperative Crafting, plus the game's own Brew Potion and Scribe Scroll. The item creation feats are also wizard bonus feats.
 
 A crafter has to meet the item's requirements. A missing spell adds 5 to the DC, as at the table. The crafting check uses the better of Knowledge (Arcana) and Lore (Religion), and Knowledge (World) for potions, the same skills the game's camp scribe and alchemist use.
 
@@ -63,6 +65,8 @@ If you update by hand, delete the old WrathMods.TabletopCrafting folder first. I
 Some of what you craft uses only the game's own content: potions, scrolls and wands of spells the game already has items for, enchanted weapons and armor, and rings and wondrous items with bonus powers. A save with only those loads without the mod. The items then show their base item's name and price but keep their enchantments.
 
 The mod's own content needs the mod. That means the crafting feats, the new potions, scrolls and wands, staves, spells on rings and wondrous items, and the added weapon and armor abilities. A save that holds any of them won't load without the mod. Keep a save from before you installed it.
+
+Dismiss your golems before removing the mod. A golem left in a save without the mod cannot die or be dismissed.
 
 ## Differences from tabletop
 

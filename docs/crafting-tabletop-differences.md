@@ -36,8 +36,24 @@ Where Wrath of the Crafters differs from the Pathfinder rules, and why. Player d
 | Dragonhide | Price and masterwork only | The game has no dragon hides to supply |
 | Belt of physical perfection +6 costs 77,000 gp | 72,000 gp, half its price | The published cost is a typo |
 
+## Golems
+
+| Tabletop | In the mod | Why |
+|---|---|---|
+| A golem's statistics are its Bestiary entry | The game's own golem units, with the game's statistics, attacks, immunities and fast healing | The game already has them |
+| Wood golem cost 8,800 gp | 9,800 gp: half of the 19,000 gp magic plus the 300 gp body | The published cost does not follow the formula of the other four golems |
+| Gold golem DC 25 and adamantine golem DC 35 | As published, not 5 + caster level | The construction entry names the DC |
+| A Craft skill for the construction check | The crafting check, with Knowledge (World) counting | The game has no Craft skills |
+| Spells the game does not have (geas/quest, limited wish, wish, polymorph any object and others) | Always missing: +5 DC each | Same as for other items |
+| A golem made with the Craft Construct feat | The Crusade workshop can also make one, for the main character | The workshop makes any item the window can design |
+| Only the creator commands a golem | The golem is the creator's pet, controlled like a party member; if the creator leaves the party for good, it follows the main character | The game's pets work this way |
+| Healing constructs: make whole, repair with Craft | A rest heals a golem fully; cure spells do not heal it | The game's own rules for its golems; the game has no make whole |
+| A destroyed golem can be rebuilt from its parts | Gone for good | |
+| The Bestiary does not limit how many golems a creator has | No limit | |
+
 Not available: dancing, ghost touch armor, etherealness, distance, impact, wounding, slick, cunning, conductive,
 menacing, courageous, ominous, glamered, impervious, allying, called, ki focus, returning, throwing, spell storing
-and firearm abilities; wand recharging; adding spells to a finished staff; cursed items; rods other than metamagic rods.
+and firearm abilities; wand recharging; adding spells to a finished staff; cursed items; rods other than metamagic rods;
+constructs other than the five golems.
 Most have no matching mechanic in the game (no incorporeal plane, no
 range increments, no nonlethal damage, no Escape Artist).

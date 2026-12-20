@@ -1,7 +1,7 @@
 # Wrath of the Crafters
 
 Wrath of the Crafters adds Pathfinder item crafting to Pathfinder: Wrath of the Righteous. You can make potions, scrolls,
-wands, staves, metamagic rods, rings, wondrous items and magic arms and armor, with the tabletop prices, caster
+wands, staves, metamagic rods, rings, wondrous items, magic arms and armor and golems, with the tabletop prices, caster
 levels, crafting checks and crafting time. The crafting window is built from the game's own screens.
 
 Differences from tabletop, with the reason for each: [crafting-tabletop-differences.md](crafting-tabletop-differences.md).
@@ -17,14 +17,16 @@ Contents:
 7. Arms and armor
 8. Rings and wondrous items
 9. Metamagic rods
-10. Item creation feats
-11. Mod settings
-12. Saves and removing the mod
+10. Golems
+11. Item creation feats
+12. Mod settings
+13. Saves and removing the mod
 
 ## 1. Opening the crafting window
 
 Make camp. The camp screen has a Crafting button on a tab below its close button, at the right edge of the page; click
-it. The window has five tabs: Potions; Scrolls, wands, staves; Arms and armor; Wondrous items, rings; Projects. The
+it. The window has six tabs: Potions; Scrolls, wands, staves; Arms and armor; Wondrous items, rings; Constructs;
+Projects. The
 left column picks the crafter, the middle column lists what that crafter can make (search, slot filter and sort at the
 top), and the right column shows the price, requirements and check for the selected item. Craft asks for confirmation
 and takes the gold.
@@ -152,17 +154,46 @@ invisible wearer attacks) comes back when the wearer leaves combat.
 Lesser, normal and greater rods of the metamagic feats the game has rods for, at their published prices, with Craft
 Rod.
 
-## 10. Item creation feats
+## 10. Golems
+
+Craft Construct makes the wood, stone, iron, gold and adamantine golems on the Constructs tab. Each golem is the
+game's own golem, with its statistics, attacks and immunities. The tab lists each golem's price, caster level,
+requirements, check and cost from its Bestiary construction entry; the tooltip quotes the entry.
+
+| Golem | Price | Cost | Caster level | DC | Days | Source |
+|---|---|---|---|---|---|---|
+| Wood golem | 19,300 gp | 9,800 gp | 12 | 17 | 20 | Bestiary |
+| Stone golem | 105,000 gp | 55,000 gp | 14 | 19 | 105 | Bestiary |
+| Iron golem | 150,000 gp | 80,000 gp | 16 | 21 | 150 | Bestiary |
+| Gold golem | 220,000 gp | 122,500 gp | 18 | 25 | 220 | Bestiary 6 |
+| Adamantine golem | 600,000 gp | 350,000 gp | 20 | 35 | 600 | Bestiary 2 |
+
+The cost is half the price of the magic plus the full price of the body's materials. Making a golem takes 1 day for
+each 1,000 gp of its price. The caster level is a requirement of the creator. Each spell or caster level the crafter
+lacks adds 5 to the DC; geas/quest, limited wish, wish, polymorph any object, alarm, animate objects, symbol of
+stunning, crushing fist and antimagic field are not in the game, so they always add 5. The check is the crafting check
+with Knowledge (World) counting, as for potions, for the construction entry's Craft skill.
+
+When the project finishes, the golem appears next to its creator and the game asks for its name. It follows its
+creator as a pet, on the party bar, into the reserve and back. A golem made by the Crusade workshop follows the main
+character. A golem heals when the party rests; cure spells do not heal it, as for the game's own golems. A golem that
+is destroyed is gone for good. If its creator leaves the party for good, the golem follows the main character. The Projects tab lists your golems with their creator and hit points; Dismiss sends one
+away for good.
+
+A golem is a pet, so it does not count against the party size. Several golems can follow one creator.
+
+## 11. Item creation feats
 
 The game's Brew Potion and Scribe Scroll, and the mod's Craft Wondrous Item (caster level 3), Craft Magic Arms and
-Armor (5), Craft Wand (5), Forge Ring (7), Craft Rod (9), Craft Staff (11), Master Craftsman and Cooperative Crafting.
+Armor (5), Craft Wand (5), Forge Ring (7), Craft Rod (9), Craft Staff (11), Craft Construct (5, with Craft Magic Arms
+and Armor and Craft Wondrous Item), Master Craftsman and Cooperative Crafting.
 They are in the regular feat list, and the item creation feats are also wizard bonus feats. Master Craftsman needs 5
 ranks in Knowledge (World), which stands in for a Craft skill. It gives +2 on crafting checks, and for wondrous
 items and arms and armor the crafter's Knowledge (World) ranks count as caster level. Cooperative Crafting gives +2 on
 the check and halves the time, when the crafter has it or when a party member who has it and the item's creation feat
 is free to help.
 
-## 11. Mod settings
+## 12. Mod settings
 
 In the game's mod manager window:
 
@@ -175,7 +206,7 @@ In the game's mod manager window:
 | Crusade workshop, later acts | 60 |
 | Crafter with the feat (magic part) | 50 |
 
-## 12. Saves and removing the mod
+## 13. Saves and removing the mod
 
 Potions, scrolls and wands of spells the game has items for, enchanted weapons and armor, and rings and wondrous items
 with bonus powers use only the game's own content. The project queue is kept inside the save as plain text. A save
@@ -185,6 +216,9 @@ enchantments.
 The mod's own content (the crafting feats, generated potions, scrolls and wands, staves, spell powers on rings and
 wondrous items, and the added weapon and armor abilities) needs the mod: a save that holds any of it does not load
 without the mod.
+
+A golem is the game's own unit, kept as a pet of its creator. Without the mod a golem stays with its creator, cannot be
+dismissed, and gets up after a fight like an animal companion. Dismiss your golems before removing the mod.
 
 The mod is one folder, `WrathMods.TabletopCrafting`, in the game's `Modifications` folder. Its rules tables, icons and
 text are inside its dll, so the folder holds only the manifest, the settings, `Assemblies/TabletopCrafting.dll` and
