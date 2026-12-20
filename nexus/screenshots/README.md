@@ -1,6 +1,6 @@
 # Screenshots
 
-Wrath of the Crafters 0.1.2, for the Nexus Mods image gallery. Each line is the file, then the title and caption to use on Nexus.
+Wrath of the Crafters 0.2.0, for the Nexus Mods image gallery. Each line is the file, then the title and caption to use on Nexus.
 
 - 01-camp-crafting-row.png: Crafting at Camp. Make camp and press Crafting to open the crafting window.
 - 02-new-weapon-adamantine-holy.png: Forge a New Weapon. Base item, material, masterwork, bonus and abilities, priced as one item.
@@ -23,3 +23,8 @@ Wrath of the Crafters 0.1.2, for the Nexus Mods image gallery. Each line is the 
 - 17-crafting-feats.png: Crafting Feats. Craft Staff, Forge Ring, Craft Wand and the rest, each with its own icon.
 - 18-mod-settings.png: Settings. Turn crafting time off, roll the checks, or change the prices.
 - 19-combat.png: Into Battle. The holy adamantine greatsword meets a babau.
+- 20-constructs.png: Craft Construct. Wood, stone, iron, gold and adamantine golems at the Bestiary's price, cost and caster level.
+- 21-golem-name.png: Name Your Golem. A finished golem stands up beside its creator and asks for a name.
+- 22-golem-party.png: The Party Grows. Iron and gold golems travel with the party, each with its own place on the party bar.
+- 23-golem-combat.png: Iron Ally. Bastion, an iron golem crafted by Ember, takes on two babaus.
+- 24-golem-list.png: Your Golems. Every golem in the party, with its creator and hit points. Dismiss one when you are done with it.
