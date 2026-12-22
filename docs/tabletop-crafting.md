@@ -195,7 +195,7 @@ is free to help.
 
 ## 12. Mod settings
 
-In the game's mod manager window:
+In the game's mod window (Ctrl+M):
 
 | Setting | Default |
 |---|---|

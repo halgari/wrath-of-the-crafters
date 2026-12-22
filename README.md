@@ -16,7 +16,17 @@ The latest release is [0.1.2](https://github.com/halgari/wrath-of-the-crafters/r
 
 1. Download the zip from Releases.
 2. Extract it into the game's Modifications folder, so that a `WrathMods.TabletopCrafting` folder ends up inside it. On Windows the folder is `%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications`. On Linux under Proton it is the same path inside the game's Proton prefix.
-3. Start the game and enable Wrath of the Crafters in the mod manager.
+3. Turn the mod on in `OwlcatModificationManagerSettings.json`, in the folder above Modifications (`%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous`). The game does not turn new mods on by itself. Create the file if it is not there, with this in it:
+
+   ```json
+   {
+     "SourceDirectories": [],
+     "EnabledModifications": ["WrathMods.TabletopCrafting"]
+   }
+   ```
+
+   If the file already lists mods, add `"WrathMods.TabletopCrafting"` to the list, separated from the others by a comma. Kitchen Sink is `"WrathMods.KitchenSink"` and Wrath of the Crafters is `"WrathMods.TabletopCrafting"`.
+4. Start the game and press Ctrl+M: the mod window lists Wrath of the Crafters once it has loaded. If it is not there, check the file: a JSON mistake stops every mod in it from loading, and a misspelled name is skipped.
 
 If you update by hand, delete the old `WrathMods.TabletopCrafting` folder before unpacking the new one.
 

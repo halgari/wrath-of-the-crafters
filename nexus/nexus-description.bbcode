@@ -46,7 +46,7 @@ A crafter has to meet the item's requirements. A missing spell adds 5 to the DC,
 
 [size=4][b]Settings[/b][/size]
 
-In the game's mod manager window:
+In the game's mod window (Ctrl+M):
 
 [list]
 [*]Crafting takes time: on by default. Turn it off and every project finishes at once.
@@ -59,7 +59,13 @@ In the game's mod manager window:
 [list=1]
 [*]Download the zip from the Files tab, or from [url]https://github.com/halgari/wrath-of-the-crafters/releases[/url]
 [*]Extract it into the game's Modifications folder, so that a WrathMods.TabletopCrafting folder ends up inside it. On Windows the folder is %USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications. On Linux under Proton it is the same path inside the game's Proton prefix.
-[*]Start the game and enable Wrath of the Crafters in the mod manager.
+[*]Turn the mod on in OwlcatModificationManagerSettings.json, in the folder above Modifications (%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous). The game does not turn new mods on by itself. Create the file if it is not there, with this in it:
+[code]{
+  "SourceDirectories": [],
+  "EnabledModifications": ["WrathMods.TabletopCrafting"]
+}[/code]
+If the file already lists mods, add "WrathMods.TabletopCrafting" to the list, separated from the others by a comma. Kitchen Sink is "WrathMods.KitchenSink" and Wrath of the Crafters is "WrathMods.TabletopCrafting".
+[*]Start the game and press Ctrl+M: the mod window lists Wrath of the Crafters once it has loaded. If it is not there, check the file: a JSON mistake stops every mod in it from loading, and a misspelled name is skipped.
 [/list]
 
 If you update by hand, delete the old WrathMods.TabletopCrafting folder first. It does not need Kitchen Sink or any other mod; Kitchen Sink only adds its guns and axe to what you can craft. I have not tested it next to other crafting mods, so use one crafting mod at a time.
