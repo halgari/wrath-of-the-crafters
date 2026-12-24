@@ -10,9 +10,19 @@ Wrath of the Crafters adds Pathfinder item crafting to Pathfinder: Wrath of the 
 
 ## Status
 
-The latest release is [0.1.2](https://github.com/halgari/wrath-of-the-crafters/releases/tag/v0.1.2). With Kitchen Sink 0.4.0 or later installed, its guns and butchering axe can be crafted too.
+The latest release is [0.3.0](https://github.com/halgari/wrath-of-the-crafters/releases/tag/v0.3.0). It installs through Unity Mod Manager or the game's own mod manager. With Kitchen Sink 0.4.0 or later installed, its guns and butchering axe can be crafted too.
 
 ## Installing
+
+Wrath of the Crafters works with Unity Mod Manager and with the game's own mod manager, the Owlcat one. Install it with one of them, not both. Unity Mod Manager is the one most players already use, so use it if you have it.
+
+With Unity Mod Manager:
+
+1. Download the zip from Releases.
+2. Open the Unity Mod Manager app and pick Pathfinder: Wrath of the Righteous. If Unity Mod Manager is not in the game yet, set the game folder on its Install tab and press Install. Then go to the Mods tab. Drag the zip onto the window, or press Install Mod and choose the zip. To do it by hand, extract the zip into the Mods folder in the game's folder, so that a `WrathMods.TabletopCrafting` folder with an `Info.json` in it ends up there.
+3. Start the game and press Ctrl+F10: the Unity Mod Manager window lists Wrath of the Crafters once it has loaded. Unticking its box, pressing Save and restarting the game turns it off. To remove it, right-click it in the app's Mods tab and choose Uninstall. The mod's settings are in the game's own mod window (Ctrl+M) either way.
+
+With the game's own mod manager:
 
 1. Download the zip from Releases.
 2. Extract it into the game's Modifications folder, so that a `WrathMods.TabletopCrafting` folder ends up inside it. On Windows the folder is `%USERPROFILE%\AppData\LocalLow\Owlcat Games\Pathfinder Wrath Of The Righteous\Modifications`. On Linux under Proton it is the same path inside the game's Proton prefix.
@@ -27,6 +37,8 @@ The latest release is [0.1.2](https://github.com/halgari/wrath-of-the-crafters/r
 
    If the file already lists mods, add `"WrathMods.TabletopCrafting"` to the list, separated from the others by a comma. Kitchen Sink is `"WrathMods.KitchenSink"` and Wrath of the Crafters is `"WrathMods.TabletopCrafting"`.
 4. Start the game and press Ctrl+M: the mod window lists Wrath of the Crafters once it has loaded. If it is not there, check the file: a JSON mistake stops every mod in it from loading, and a misspelled name is skipped.
+
+If it is installed both ways, only the first copy to start is used and the other does nothing. The game shows a message at the main menu that names both installs. Delete one of the two `WrathMods.TabletopCrafting` folders and the message goes away. To move from one manager to the other, remove the old install first, then install with the new manager. Your settings and saves do not depend on which manager loaded the mod.
 
 If you update by hand, delete the old `WrathMods.TabletopCrafting` folder before unpacking the new one.
 
