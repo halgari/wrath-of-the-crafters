@@ -10,7 +10,7 @@ Wrath of the Crafters adds Pathfinder item crafting to Pathfinder: Wrath of the 
 
 ## Status
 
-The latest release is [0.3.0](https://github.com/halgari/wrath-of-the-crafters/releases/tag/v0.3.0). It installs through Unity Mod Manager or the game's own mod manager. With Kitchen Sink 0.4.0 or later installed, its guns and butchering axe can be crafted too.
+The latest release is [0.3.1](https://github.com/halgari/wrath-of-the-crafters/releases/tag/v0.3.1), which fixes the mod not starting in Unity Mod Manager when Vortex installed it. It installs through Unity Mod Manager or the game's own mod manager. With Kitchen Sink 0.4.0 or later installed, its guns and butchering axe can be crafted too.
 
 ## Installing
 
